@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("bazyDanych_lab9_p_wizualne")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d9c8c1b9c88a18c25067f9af1d45ea85c9ef47d")]
 [assembly: System.Reflection.AssemblyProductAttribute("bazyDanych_lab9_p_wizualne")]
 [assembly: System.Reflection.AssemblyTitleAttribute("bazyDanych_lab9_p_wizualne")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
